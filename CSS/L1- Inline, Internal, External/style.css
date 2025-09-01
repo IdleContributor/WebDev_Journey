@@ -1,0 +1,48 @@
+/* CSS works by taking in four factors, listed in order from highest weight to least weight:
+
+1. Origin and importance.
+2. Specificity.
+3. Order in the file.
+4. Inheritance. */
+ 
+/* Ways to add css:
+1. Inline
+2. Internal
+3. External */
+
+/* h1{
+	font-size: smaller;
+	text-align: center;
+} */
+
+/* Selectors: with help of them we can target any html element or multiple elements and apply properties to them. 
+
+Element Selector: can target with tag name
+
+Id Selector: access using #
+
+Class Selector: access using dot(.), multiple elements can have same class.
+
+Group Selector: access using comma(,)
+
+Universal Selector: assigns property of everything present.
+					accessed with (*). 
+										ex: *{
+												property defiened here
+												padding: 0;
+											}
+
+*/
+
+
+
+
+
+
+
+
+
+
+
+
+
