@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>Objects</title>
+</head>
+<body>
+
+  <script>
+
+    /* Objects:
+      -> are used to group multiple values together
+      -> are used to use multiple values together    
+    */
+/*
+    const product = {
+      name: 'socks',
+      price: 1090
+    };
+
+    console.log(product);
+    console.log(product.name);
+    console.log(product.price);
+
+    product.name = 'cotton socks';
+    console.log(product);
+
+    product.newProperty = true; //adding a new property
+    console.log(product);
+
+    delete product.newProperty; // deleting an existing property
+    console.log(product);
+    */
+/*
+    const prod2 = {
+      name: 'shirt',
+      'delievery-time': '1 day',
+      rating: {
+        stars: 4.5,
+        count: 87
+      },
+      fun: function function1(){
+        console.log('function inside object');
+      }
+    };
+
+    // Methods: functions present inside an object.
+    //ex: "fun" in the above case, console.log is also a method
+    // with cosole being an object, and log() being a funcition present inside console object.
+    // Math.random follows similar fate.
+
+    console.log(prod2);
+    console.log(prod2.name);
+    console.log(prod2['name']);
+
+    console.log(prod2['delievery-time']);
+
+    prod2.fun();
+
+    console.log(typeof console);
+    console.log(typeof console.log);
+
+    /* 
+    Built-In OBjects: provided inside the language, like console.log
+     now 2 more built-in objects: json and local storage
+
+    json: javascript object notation
+          similar syntax to js object, but with less features.
+
+          json syntax
+
+    */
+/*
+    console.log(JSON.stringify(prod2));
+    //stringify is a method stored inside json object, used to convert obj to string, and any fucntion inside the orignal obj, doesn't gets converted, because json doesn't support functions.
+
+    const jsonString = JSON.stringify(prod2);
+    console.log(jsonString);
+
+    console.log(JSON.parse(jsonString)); //parse is also a method, which converts the string back to orignal object
+
+    */
+
+    console.log('hello'.length);
+    console.log('hello'.toUpperCase());
+    //read about AUTO-BOXING.
+
+    const object1 = {
+      message: 'hello'
+    };
+
+    const object2 = object1;
+
+    object1.message = 'Good job';
+    console.log(object1);
+    console.log(object2);
+
+    const object3 = {
+      message: 'Good job'
+    };
+
+    console.log(object3 === object1);
+    console.log(object2 === object1);
+
+    const object4 = {
+      message: 'Good job',
+      price: 799
+    };
+
+   // const message = object4.message;
+    const{message, price} = object4; // de-structuring.
+
+    console.log(message);
+    console.log(price);
+
+    const object5 = {
+      //message: message
+      // message, //short-hand property
+      // method: function function1(){
+      //   console.log('method');
+      // },
+      method() {
+        console.log('method');
+      }
+    };
+    console.log(object5);
+    object5.method();
+
+
+  </script>
+
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booleans</title>
+</head>
+<body>
+  <script>
+    true
+    false
+
+    console.log(3<5);
+
+    console.log(5 === '5.00');
+
+    // if(true){
+    //   console.log('hello');
+    // }else{
+    //   console.log('else');
+    // }
+
+    // const age = 15;
+
+    // if(age>=16){
+    //   console.log('you can drive');
+    // }else if(age>=14){
+    //   console.log('almost there');
+    // }else{
+    //   console.log('you cannot drive');
+    // }
+
+    /*
+    console.log(true && true);
+    console.log(true && false);
+    console.log(true || true);
+    console.log(!true); // reverse the boolean value, NOT OPERATOR
+
+    --------------------------------
+    TRUTHY AND FALSY VALUES:
+
+      values that behave as true and false.
+      in javascript, there are 5 values that behave as false, besides the false statement itself.
+
+      these 5 values are:
+
+      NaN, null, undefined, 0, '', false [all falsy values, including false]
+
+      Any other value other than these 6(including false), will behave as true.
+
+      ex: if(5){
+            <code>
+          }
+              in this case, the code will run, as 5 will be treated as truthy value.
+     */
+
+    if(0) {
+      console.log('truthy');
+    }
+
+    const car = 5;
+
+    if(car){ // in this case, we could simply write, 'car' instead of 'car>2 or car>5' as is car has a number, it will be treated as truthy value and code will run, and if car is 0, it will be a falsy value.
+      console.log('car is available');
+    }
+
+    console.log(!0);
+    console.log('text'/5);
+
+    let varx;
+    console.log(varx);
+
+    const result = 0 ? 'truthy' : 'false'; //ternary operator, shortcut for if statement
+    console.log(result);
+
+    false && console.log('hello');
+
+    const msg = 5 && 'hello';
+    console.log(msg);
+
+    const currency = undefined || 'USD';
+    console.log(currency);
+
+  </script>
+</body>
+</html>

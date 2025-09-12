@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Functions</title>
+</head>
+<body>
+  <script>
+
+    /* Function Name Rules:
+
+    all same as variable name, fucntion definition syntax:
+
+    function function_name (any_parameters) {
+      //code
+    }
+
+    Return Statement: it helps us get a value out of a function.
+    
+    */
+/*
+    function function1(){
+      console.log('hello');
+      console.log(2+2);
+    }
+
+    function1();
+    function1();
+*/
+
+    function calculateTax(cost, taxPercent = 0.1) {
+      console.log(cost * taxPercent);
+    }
+
+    calculateTax(2000, 0.2);
+    calculateTax(5000);
+
+  </script>
+</body>
+</html>
